@@ -2,7 +2,7 @@
 //  SceneDelegate.swift
 //  GreatCourse
 //
-//  Created by Vignesh S on 19/09/25.
+//  Created by Monica N on 19/09/25.
 //
 
 import UIKit
